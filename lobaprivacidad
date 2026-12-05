@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de Loba</title>
+<meta name="description" content="Política de privacidad de Loba, el juego de cartas de Bolivia.">
+<style>
+  :root { --bg:#1a0f2e; --card:#261640; --gold:#d9a441; --text:#f3ecff; --dim:#bfb3d6; --line:rgba(217,164,65,.25); }
+  * { box-sizing: border-box; }
+  body { margin:0; background:linear-gradient(180deg,#2a1450,var(--bg) 320px) var(--bg); color:var(--text);
+         font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 72px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; color:var(--gold); }
+  h2 { font-size:1.2rem; margin:20px 0 8px; color:var(--gold); }
+  p, li { color:var(--text); }
+  .meta { color:var(--dim); margin:0 0 28px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:4px 22px 18px; margin-top:18px; }
+  a { color:var(--gold); }
+  footer { margin-top:36px; color:var(--dim); font-size:.9rem; text-align:center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidad de Loba</h1>
+  <p class="meta"><strong>Última actualización:</strong> 4 de diciembre de 2026<br>
+  <strong>Responsable:</strong> El Oso Diabloso · Contacto: <a href="mailto:pablosilvetty@gmail.com">pablosilvetty@gmail.com</a></p>
+
+  <section>
+    <h2>Qué es Loba</h2>
+    <p>Loba es un juego de cartas para Android e iOS. Puedes jugar solo contra la máquina o en línea con amigos.</p>
+  </section>
+
+  <section>
+    <h2>Qué datos usamos</h2>
+    <p><strong>Juego contra la máquina:</strong> todo se queda en tu celular (preferencias, partida guardada, trofeos). No enviamos nada.</p>
+    <p><strong>Juego en línea:</strong> para crear o unirte a una sala usamos Firebase (Google). Se crea un identificador anónimo
+    (no pedimos nombre real, correo ni teléfono). Se guardan temporalmente, mientras dura la sala: ese identificador,
+    el apodo que elijas, el código de la sala y las jugadas de la partida. Al salir de la sala los datos se borran y,
+    si alguien cierra la app a la fuerza, vencen solos en pocas horas.</p>
+    <p><strong>Anuncios:</strong> la versión gratis muestra anuncios de Google AdMob. AdMob puede usar el identificador de publicidad
+    de tu aparato y datos técnicos (modelo, idioma, país aproximado) para mostrar anuncios y medir su funcionamiento. En los países
+    donde la ley lo exige te pedimos tu consentimiento antes. Puedes cambiar tu elección en los ajustes de tu celular
+    (Android: Ajustes &gt; Google &gt; Anuncios; iPhone: Ajustes &gt; Privacidad &gt; Seguimiento).
+    Con <strong>Loba Premium</strong> no se muestran anuncios.</p>
+    <p><strong>Compras:</strong> la compra de Premium la procesa Google Play o Apple. Nosotros no vemos ni guardamos tus datos de pago.</p>
+  </section>
+
+  <section>
+    <h2>Con quién compartimos datos</h2>
+    <p>Solo con los proveedores necesarios para que el juego funcione: Google (Firebase y AdMob) y la tienda de aplicaciones
+    (Google Play o App Store). No vendemos tus datos.</p>
+  </section>
+
+  <section>
+    <h2>Niños</h2>
+    <p>Loba no está dirigido a menores de 13 años y no recopilamos a sabiendas datos de menores.</p>
+  </section>
+
+  <section>
+    <h2>Tus derechos</h2>
+    <p>Puedes pedirnos información o la eliminación de datos escribiendo a <a href="mailto:pablosilvetty@gmail.com">pablosilvetty@gmail.com</a>.
+    Como el identificador en línea es anónimo y se borra solo, para localizarlo necesitaremos que nos indiques el código de sala
+    y la fecha aproximada. Desinstalar la app borra todo lo guardado en tu celular.</p>
+  </section>
+
+  <section>
+    <h2>Cambios</h2>
+    <p>Si cambiamos esta política publicaremos la nueva versión en esta misma dirección.</p>
+  </section>
+
+  <footer>© El Oso Diabloso · Loba</footer>
+</main>
+</body>
+</html>
